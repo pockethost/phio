@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **phio is now `pockethost`.** This repo is archived and the `phio` npm package is deprecated.
+>
+> ```bash
+> npm rm -g phio && npm i -g pockethost
+> ```
+>
+> The CLI now lives in the main repo at [pockethost/pockethost › packages/cli](https://github.com/pockethost/pockethost/tree/main/packages/cli). Docs: https://pockethost.io/docs/cli
+
 # phio: the pockethost.io CLI
 
 **Auth**
